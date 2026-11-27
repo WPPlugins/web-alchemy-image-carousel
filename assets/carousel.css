@@ -1,0 +1,16 @@
+.waic-carousel{max-width:100%;min-width:0;margin-block:1.5rem;color:inherit}
+.waic-viewport{position:relative;max-width:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain}
+.waic-track{display:flex;gap:var(--waic-gap,16px);width:100%;align-items:stretch}
+.waic-slide{flex:0 0 min(100%,var(--waic-width,320px));min-width:0;box-sizing:border-box;scroll-snap-align:start}
+.waic-slide>a{display:block;color:inherit;text-decoration:none}
+.waic-slide img{display:block;box-sizing:border-box;width:100%;height:var(--waic-height,240px);object-fit:cover;border-radius:6px;background:#eee}
+.waic-caption{display:block;padding:12px 2px;line-height:1.45;overflow-wrap:anywhere;font-size:inherit}
+.waic-controls{display:none;align-items:center;gap:10px;margin-top:12px}
+.waic-enhanced .waic-controls{display:flex}
+.waic-controls button{font:inherit;width:44px;height:44px;flex:0 0 44px;border:1px solid #717171;background:#fff;color:#202020;border-radius:6px;padding:8px;cursor:pointer;line-height:1}
+.waic-controls button:disabled{opacity:.5;cursor:default}
+.waic-controls button:hover:not(:disabled){background:#eee}
+.waic-controls button:focus-visible,.waic-viewport:focus-visible,.waic-slide a:focus-visible{outline:3px solid #2463eb;outline-offset:-3px}
+.waic-position{font-size:.9em;font-variant-numeric:tabular-nums;min-width:5ch;white-space:nowrap}
+.waic-carousel[data-waic-rtl="true"] .waic-controls button span{display:block;transform:scaleX(-1)}
+@media(prefers-reduced-motion:reduce){.waic-viewport{scroll-behavior:auto}}

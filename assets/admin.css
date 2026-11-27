@@ -1,0 +1,10 @@
+.waic-fields{display:flex;gap:16px;flex-wrap:wrap}
+.waic-fields label,.waic-row label{display:block;margin-bottom:5px}
+.waic-fields input{width:120px}
+#waic-rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.waic-row{border:1px solid #c3c4c7;border-radius:4px;padding:12px;min-width:0}
+.waic-row-toolbar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.waic-preview{height:100px;display:flex;align-items:center;justify-content:center;background:#f0f0f1}
+.waic-preview img{max-height:100px;max-width:100%;width:auto;object-fit:contain}
+.waic-row input{box-sizing:border-box;max-width:100%}
+#waic-status{min-height:1.5em}
